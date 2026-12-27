@@ -4,6 +4,55 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      header {
+        background-color: #222;
+        color: white;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      nav a {
+        color: yellow;
+        margin-right: 15px;
+      }
+      h2 {
+        color: blue;
+      }
+      footer {
+        text-align: center;
+      }
+      table {
+        width: 100%;
+      }
+      section {
+        border: 1px solid gray;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 20px 0;
+      }
+      img {
+        border-radius: 50%;
+      }
+      #about {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+      @media (max-width: 600px) {
+        header {
+          flex-direction: column;
+        }
+        #about {
+          flex-direction: column;
+        }
+      }
+    </style>
   </head>
   <body>
     <header>
@@ -60,23 +109,28 @@
           <input type="email" id="useremail" name="useremail" required /><br />
           <label for="userpassword">Password :</label>
           <input
-            type="text"
+            type="password"
             id="userpassword"
             name="userpassword"
             required
           /><br />
           <p>Gender</p>
-          <input type="radio" name="gender" value="male" />
+          <input type="radio" id="male" name="gender" value="male" />
           <label for="male">Male</label>
-          <input type="radio" name="gender" value="female" />
+          <input type="radio" id="female" name="gender" value="female" />
           <label for="female">Female</label><br />
           <p>Skill</p>
-          <input type="checkbox" name="skill" value="html" />
-          <label for="skill">HTML</label>
-          <input type="checkbox" name="skill" value="css" />
-          <label for="skill">CSS</label>
-          <input type="checkbox" name="skill" value="JavaScript" />
-          <label for="skill">JavaScript</label>
+          <input type="checkbox" id="html" name="skill" value="html" />
+          <label for="html">HTML</label>
+          <input type="checkbox" id="css" name="skill" value="css" />
+          <label for="css">CSS</label>
+          <input
+            type="checkbox"
+            id="javascript"
+            name="skill"
+            value="JavaScript"
+          />
+          <label for="javascript">JavaScript</label><br />
           <button>Submit</button>
         </form>
       </section>
