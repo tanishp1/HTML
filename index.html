@@ -3,26 +3,29 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tanish Pawar</title>
+    <title>Document</title>
   </head>
   <body>
-    <h2>My Education</h2>
-    <table border="1">
-      <tr>
-        <th>Course</th>
-        <th>Year</th>
-        <th>Result</th>
-      </tr>
-      <tr>
-        <td>MERN</td>
-        <td>2024</td>
-        <td>90</td>
-      </tr>
-      <tr>
-        <td>Full stack developer</td>
-        <td>2025</td>
-        <td>80</td>
-      </tr>
-    </table>
+    <form>
+      <label for="username">Name: </label>
+      <input type="text" name="username" required /><br />
+      <label for="useremail"> Email: </label>
+      <input type="email" name="useremail" required /><br />
+      <label for="userpassword">Password :</label>
+      <input type="text" name="userpassword" required />
+      <p>Skill</p>
+      <input type="checkbox" name="skill" value="html" />
+      <label for="html">HTML</label>
+      <input type="checkbox" name="skill" value="css" />
+      <label for="css">CSS</label>
+      <input type="checkbox" name="skill" value="javascript" />
+      <label for="javascript">JavaScript</label><br />
+      <p>Gender</p>
+      <input type="radio" name="gender" value="Male" />
+      <label for="male">Male</label>
+      <input type="radio" name="gender" value="female" />
+      <label for="female">Female</label><br />
+      <button>Submit</button>
+    </form>
   </body>
 </html>
